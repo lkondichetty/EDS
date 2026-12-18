@@ -1,0 +1,43 @@
+{
+  "definitions": [
+    {
+      "title": "Anchor Test",
+      "id": "anchor-test",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "core/franklin/components/block/v1/block",
+            "template": { "name": "Anchor Test", "model": "anchor-test" }
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "anchor-test",
+      "fields": [
+        {
+          "component": "aem-content",
+          "name": "linkWithRoot",
+          "label": "Link (aem-content, rootPath set)",
+          "valueType": "string",
+          "validation": { "rootPath": "/content/eds" }
+        },
+        {
+          "component": "aem-content",
+          "name": "linkNoRoot",
+          "label": "Link (aem-content, no rootPath)",
+          "valueType": "string"
+        },
+        {
+          "component": "text",
+          "name": "linkText",
+          "label": "Link (plain text control)",
+          "valueType": "string"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}

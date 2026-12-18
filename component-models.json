@@ -142,6 +142,32 @@
     ]
   },
   {
+    "id": "anchor-test",
+    "fields": [
+      {
+        "component": "aem-content",
+        "name": "linkWithRoot",
+        "label": "Link (aem-content, rootPath set)",
+        "valueType": "string",
+        "validation": {
+          "rootPath": "/content/eds"
+        }
+      },
+      {
+        "component": "aem-content",
+        "name": "linkNoRoot",
+        "label": "Link (aem-content, no rootPath)",
+        "valueType": "string"
+      },
+      {
+        "component": "text",
+        "name": "linkText",
+        "label": "Link (plain text control)",
+        "valueType": "string"
+      }
+    ]
+  },
+  {
     "id": "card",
     "fields": [
       {
