@@ -32,7 +32,7 @@
         },
         {
           "component": "text",
-          "name": "linkText",
+          "name": "linkPlain",
           "label": "Link (plain text control)",
           "valueType": "string"
         }
